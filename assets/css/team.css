@@ -1,0 +1,132 @@
+/* Team-site additions on top of style.css */
+
+/* ---------- hero headline (two lines instead of a personal name) ---------- */
+
+.home-name--team .home-name-jp {
+  font-size: clamp(38px, 5.8vw, 76px);
+  letter-spacing: 0.1em;
+}
+
+.home-name--team .hn-line {
+  display: block;
+}
+
+.home-name--team .hn-line--accent {
+  position: relative;
+  display: inline-block;
+  isolation: isolate;
+}
+
+/* vermilion brush underline under the second line */
+.home-name--team .hn-line--accent::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0.1em;
+  bottom: -0.06em;
+  height: 0.1em;
+  background: var(--shu);
+  opacity: 0.85;
+  border-radius: 2px;
+  transform: skewX(-12deg);
+  z-index: -1;
+}
+
+html[lang="en"] .home-name--team .home-name-jp {
+  font-size: clamp(32px, 4.4vw, 58px);
+  letter-spacing: 0.02em;
+}
+
+/* ---------- hero stats ---------- */
+
+.home-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  margin-top: 44px;
+  border-top: 1px solid var(--line);
+  max-width: 520px;
+}
+
+.home-stats > div {
+  flex: 1 1 0;
+  min-width: 120px;
+  padding: 18px 20px 0 0;
+}
+
+.home-stats > div + div {
+  padding-left: 20px;
+  border-left: 1px solid var(--line);
+}
+
+.home-stats dt {
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  color: var(--usuzumi);
+  margin-bottom: 4px;
+}
+
+.home-stats dd {
+  font-family: var(--f-mincho);
+  font-weight: 800;
+  font-size: clamp(28px, 3vw, 36px);
+  line-height: 1.1;
+  color: var(--sumi);
+}
+
+.home-stats dd small {
+  margin-left: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--shu);
+}
+
+/* ---------- footer: brand + links only ---------- */
+
+.footer-inner--team {
+  grid-template-columns: 1.6fr 1fr;
+}
+
+@media (max-width: 960px) {
+  .footer-inner--team {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .home-stats > div {
+    padding-right: 12px;
+  }
+
+  .home-stats > div + div {
+    padding-left: 12px;
+  }
+}
+
+/* ---------- small screens: keep logo / language switch on one line ---------- */
+
+.logo-jp,
+.lang-switch button {
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .home-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .home-stats > div {
+    min-width: 0;
+  }
+
+  .logo-jp {
+    letter-spacing: 0.08em;
+  }
+}
+
+@media (max-width: 380px) {
+  .logo-text .logo-en {
+    display: none;
+  }
+}

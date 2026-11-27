@@ -1,0 +1,5 @@
+# source screenshots / PDFs of the old personal site (contain personal info)
+info/
+
+.DS_Store
+Thumbs.db

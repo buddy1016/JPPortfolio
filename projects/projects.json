@@ -1,0 +1,1272 @@
+[
+  {
+    "name": "enechain｜エネルギーマーケットを運営する企業のコーポレートサイトを制作",
+    "desc": "動画を使ったファーストビューと日英2言語対応で、事業の世界観とビジョンが伝わるサイトを構築しました。",
+    "desc_en": "A bilingual (JA/EN) corporate site with a full-screen video hero that conveys the company's vision for Japan's energy market.",
+    "image": "enechain.co.jp.webp",
+    "category": "website corporate responsive-design animation ui-ux",
+    "industry": [
+      "it",
+      "finance",
+      "energy"
+    ],
+    "links": {
+      "view": "https://enechain.co.jp/"
+    }
+  },
+  {
+    "name": "佐藤設備｜施工実績と採用情報を発信する設備工事会社のサイトを制作",
+    "desc": "「安全・丁寧・誠実」の理念を軸に、事業内容・施工実績・会社概要・採用情報を分かりやすく整理しました。",
+    "desc_en": "A site for a building-services contractor that presents its values, services, project record and recruitment information clearly.",
+    "image": "310setsubi.co.jp.webp",
+    "category": "website corporate responsive-design seo ui-ux",
+    "industry": [
+      "construction",
+      "facilities"
+    ],
+    "links": {
+      "view": "https://310setsubi.co.jp/"
+    }
+  },
+  {
+    "name": "Academia Links｜“選ばれるブランド”づくりを支援する企業のサイトを制作",
+    "desc": "アートワークを大胆に使ったビジュアルで、ブランディング支援の考え方とサービス・お客様の声を伝えるサイトです。",
+    "desc_en": "A visually bold site for a branding company, presenting its approach, services and client testimonials.",
+    "image": "academia-links.co.jp.webp",
+    "category": "website corporate design animation ui-ux",
+    "industry": [
+      "consulting",
+      "advertising"
+    ],
+    "links": {
+      "view": "https://academia-links.co.jp/"
+    }
+  },
+  {
+    "name": "アニヴェルセル｜全国の結婚式場を探せるブライダルブランドサイトを制作",
+    "desc": "東京・神奈川・長野・愛知・大阪などエリア別に式場を一覧でき、各式場サイトやフェアへスムーズに案内します。",
+    "desc_en": "A bridal brand site that lists wedding venues by region and guides visitors to each venue's site and bridal fairs.",
+    "image": "anniversaire.co.jp.webp",
+    "category": "website design responsive-design ui-ux hospitality",
+    "industry": [
+      "wedding"
+    ],
+    "links": {
+      "view": "https://anniversaire.co.jp/"
+    }
+  },
+  {
+    "name": "えがお｜新卒・中途採用を伝える採用サイトを制作",
+    "desc": "社員の表情を大きく見せるビジュアルで、企業理念・社員紹介・募集要項まで働くイメージが伝わる構成にしました。",
+    "desc_en": "A recruitment site with large employee portraits, covering company philosophy, staff interviews and job listings for new grads and mid-career hires.",
+    "image": "join-egao.jp.webp",
+    "category": "website corporate responsive-design animation ui-ux",
+    "industry": [
+      "staffing"
+    ],
+    "links": {
+      "view": "https://join-egao.jp/"
+    }
+  },
+  {
+    "name": "LIVE CREATE｜創エネ・省エネの住まいづくりを提案する企業のサイトを制作",
+    "desc": "太陽光・蓄電池・エコキュートなどのサービス紹介、施工実績、コラムを備え、安心できる「いえづくり」を伝えます。",
+    "desc_en": "A site for a home-energy company offering solar, battery and eco-friendly housing solutions, with case studies and a column section.",
+    "image": "livecreate.jp.webp",
+    "category": "website wordpress responsive-design seo ui-ux",
+    "industry": [
+      "realestate",
+      "energy",
+      "construction"
+    ],
+    "links": {
+      "view": "https://livecreate.jp/"
+    }
+  },
+  {
+    "name": "PLUS ONE｜会員登録と求人検索を備えた人材派遣サイトを制作",
+    "desc": "ポップなデザインで登録の流れやお仕事情報を分かりやすく見せ、ログイン・店舗様向けページまで構築しました。",
+    "desc_en": "A playful staffing site with job search, member registration and login, plus a dedicated area for client businesses.",
+    "image": "plus1-haken.jp.webp",
+    "category": "website job-search membership responsive-design ui-ux",
+    "industry": [
+      "staffing"
+    ],
+    "links": {
+      "view": "https://plus1-haken.jp/"
+    }
+  },
+  {
+    "name": "REALATION｜クリエイティブとSNSマーケティングを手がける企業のサイトを制作",
+    "desc": "ショーリール動画を中心に据え、キャスティング・SNSマーケティング・アカウントプロデュースの事業を発信します。",
+    "desc_en": "A site built around a showreel video for a marketing company covering creative, casting, social media marketing and account production.",
+    "image": "realation.jp.webp",
+    "category": "website corporate animation design ui-ux",
+    "industry": [
+      "advertising",
+      "entertainment"
+    ],
+    "links": {
+      "view": "https://realation.jp/"
+    }
+  },
+  {
+    "name": "Running Home Run｜イベント・クリエイティブ制作会社のブランドサイトを制作",
+    "desc": "大胆なタイポグラフィとスライドで実績をピックアップし、企画・制作の幅広さが伝わるサイトにしました。",
+    "desc_en": "A brand site for an events and creative agency, using bold typography and a project slider to showcase its work.",
+    "image": "running-hr.co.jp.webp",
+    "category": "website corporate animation design ui-ux",
+    "industry": [
+      "advertising"
+    ],
+    "links": {
+      "view": "https://running-hr.co.jp/"
+    }
+  },
+  {
+    "name": "ていねい通販｜コラム「ていねい通信」を備えた通販サイトを制作",
+    "desc": "季節感のあるやさしいデザインで、商品の情報と暮らしに役立つコラムを発信できる構成にしました。",
+    "desc_en": "A warm, seasonal e-commerce site with a lifestyle column that shares product stories and everyday tips.",
+    "image": "teinei.co.jp.webp",
+    "category": "website ec ecommerce wordpress design ui-ux",
+    "industry": [
+      "retail"
+    ],
+    "links": {
+      "view": "https://teinei.co.jp/"
+    }
+  },
+  {
+    "name": "Webデータを自動収集・AI分析する業務ダッシュボードを開発",
+    "desc": "Web情報の収集・分析・可視化を一つの管理画面にまとめました",
+    "desc_en": "We've consolidated the collection, analysis, and visualization of web data into a single dashboard.",
+    "image": "841377_1000_0.webp",
+    "category": "ai data-analysis automation",
+    "industry": [
+      "it"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "メーカー向け業務・進捗管理システムを要件整理から設計・開発",
+    "desc": "要件整理から画面設計・開発まで一貫し、現場で使いやすい仕組みを構築",
+    "desc_en": "We provide end-to-end support—from requirements analysis to screen design and development—to build systems that are easy to use in the field.",
+    "image": "841524_1000_0.webp",
+    "category": "webapp system requirement-definition",
+    "industry": [
+      "manufacturer",
+      "manufacturing"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "Shopifyテーマを全面リニューアルし、SEOを維持したECサイトを構築",
+    "desc": "SEOを維持しながら、Shopifyテーマを全面改修・再構築",
+    "desc_en": "Completely Overhauling and Rebuilding a Shopify Theme While Maintaining SEO",
+    "image": "841594_1000_0.webp",
+    "category": "website ec shopify",
+    "industry": [
+      "retail"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "AI駆動型カスタマーエンゲージメントポータルサイトを開発",
+    "desc": "マーケティングエージェンシー向けのSaaSプラットフォーム開発のご依頼をいただき、営業メールの追跡・キャンペーン管理・顧客ポータルの統合を提案いたしました。",
+    "desc_en": "We received a request to develop a SaaS platform for a marketing agency and proposed integrating sales email tracking, campaign management, and a customer portal.",
+    "image": "774530_1000_0.webp",
+    "category": "webapp marketing saas crm integration automation api",
+    "industry": [
+      "it",
+      "advertising"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "AI連携型Android業務支援アプリ開発",
+    "desc": "中小企業向け業務支援アプリの設計・開発を担当し、要件定義からUI設計、実装、テストまで一貫して対応するとともに、KotlinとPythonを用いたAIデータ分析、自動分類、プッシュ通知、管理画面とのリアルタイム同期機能を実装しました。",
+    "desc_en": "I was responsible for the design and development of a business support app for small and medium-sized enterprises, handling the entire process from requirements definition to UI design, implementation, and testing. I also implemented AI data analysis, automatic classification, push notifications, and real-time synchronization with the admin panel using Kotlin and Python.",
+    "image": "745013_1000_0.webp",
+    "category": "app android ai python system",
+    "industry": [
+      "it",
+      "consulting"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "AI・生成AIを活用した業務効率化システム（RAG・AIチャット・業務自動化）を開発",
+    "desc": "生成AIを活用した社内業務支援システムを設計・開発し、ChatGPT・Claude・Geminiとの連携、RAGによる社内文書検索、文書生成・要約・翻訳、ユーザー管理などの機能を実装し、AWS環境へのデプロイまで一貫して対応しました。",
+    "desc_en": "We designed and developed an in-house business support system utilizing generative AI. We implemented features such as integration with ChatGPT, Claude, and Gemini; internal document search using RAG; document generation, summarization, and translation; and user management, and handled the entire process through to deployment in an AWS environment.",
+    "image": "798886_1000_0.webp",
+    "category": "ai python text-generate webapp rag",
+    "industry": [
+      "it",
+      "consulting"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "FlutterFlow×Firebase SNSアプリ開発（AIマッチング）",
+    "desc": "FlutterFlowとFirebaseを活用し、AIマッチング、SNS、サブスクリプション課金、高速検索、プッシュ通知などを備えたiOS・Android対応アプリ「Ribbon」を開発し、App StoreおよびGoogle Playへの公開まで一貫して担当しました。",
+    "desc_en": "Using FlutterFlow and Firebase, I developed “Ribbon,” an iOS and Android app featuring AI matching, social networking, subscription billing, high-speed search, and push notifications, and was responsible for the entire process from development through to its release on the App Store and Google Play.",
+    "image": "753768_1000_0.webp",
+    "category": "app ai payment firebase no-code",
+    "industry": [
+      "it",
+      "dating",
+      "entertainment"
+    ],
+    "links": {
+      "view": "https://play.google.com/store/apps/details?id=jp.highcreation.ribbon&hl=ja"
+    }
+  },
+  {
+    "name": "AI顔診断と髪型・メイクシミュレーションアプリを開発",
+    "desc": "AIを活用した顔診断・メイク・髪型シミュレーションアプリの開発に参画し、顔特徴点の検出、画像処理の最適化、髪型・メイクのバーチャル試着、肌・顔タイプ診断などの機能実装とUI/UX設計を担当しました。",
+    "desc_en": "I participated in the development of an AI-powered facial analysis, makeup, and hairstyle simulation app, where I was responsible for implementing features such as facial landmark detection, image processing optimization, virtual try-on of hairstyles and makeup, and skin and facial type analysis, as well as UI/UX design.",
+    "image": "834201_1000_0.webp",
+    "category": "app ai image-generate image-processing ui-ux",
+    "industry": [
+      "salon",
+      "fashion",
+      "it"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "AI統合ハブ型SaaSプラットフォームを開発",
+    "desc": "React・Node.js・Pythonを用いて、OpenAI APIとSlack・LINE・Chatwork・Teams・メールなどを連携したSaaS型業務自動化システムをスクラッチ開発し、AIによる要約・自動返信・ナレッジ検索、外部サービス連携、バックエンドAPI設計からデプロイまで一貫して担当しました。",
+    "desc_en": "Using React, Node.js, and Python, I developed a SaaS-based business automation system from scratch that integrates the OpenAI API with Slack, LINE, Chatwork, Teams, email, and other services. I was responsible for the entire process—from AI-powered summarization, automated replies, and knowledge search to integration with external services, as well as backend API design and deployment.",
+    "image": "701477_1000_0.webp",
+    "category": "ai text-generate webapp api system",
+    "industry": [
+      "it",
+      "advertising"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "ATRIUM｜写真で家の魅力が伝わる工務店のホームページを制作",
+    "desc": "WordPressを活用し、施工事例の写真を大きく見せるデザインと事例の絞り込み機能を備えた工務店向けWebサイトを制作し、事業紹介・会社案内・ブログから資料請求・見学会予約・お問い合わせまで、検討段階に応じた導線設計とレスポンシブ対応、更新マニュアルの作成まで一貫して対応しました。",
+    "desc_en": "Using WordPress, we created a website for a construction company featuring a design that prominently displays photos of past projects and a project filter function. We provided end-to-end support—from designing user flows tailored to each stage of the customer’s decision-making process (including business overviews, company profiles, blogs, requests for materials, open house reservations, and inquiries) to ensuring responsive design and creating an update manual.",
+    "image": "867558_1000_0.webp",
+    "category": "website wordpress responsive design ui-ux contact-form",
+    "industry": [
+      "construction",
+      "realestate"
+    ],
+    "links": {
+      "view": "https://web-prepa.com/demo-atrium/?view=1"
+    }
+  },
+  {
+    "name": "MEDIRISE｜求人検索と会員ページを備えた医療人材マッチングサイトを制作",
+    "desc": "医療機関と医療従事者をつなぐ人材マッチングサービス「MEDIRISE」のデザインサンプルを制作し、職種・エリア・働き方による求人検索、会員登録・ログイン、気になる求人の保存機能を実装するとともに、利用者別の配色設計とスマートフォン対応により、求人検索から応募・登録までスムーズに進められるサイトを構築しました。",
+    "desc_en": "We created design mockups for “MEDIRISE,” a talent matching service that connects healthcare facilities with medical professionals. We implemented features such as job searches by job type, location, and work style; user registration and login; and the ability to save jobs of interest. By designing a color scheme tailored to each user group and optimizing the site for smartphones, we built a website that allows users to move seamlessly from job searches to applications and registration.",
+    "image": "867597_1000_0.webp",
+    "category": "website job-search ui-ux responsive-design membership",
+    "industry": [
+      "medical",
+      "staffing"
+    ],
+    "links": {
+      "view": "https://web-prepa.com/medirise/"
+    }
+  },
+  {
+    "name": "ひとまど｜物件を比べて探せるシェアハウス運営会社のサイトを制作",
+    "desc": "WordPressを活用し、大阪・京都・神戸・奈良で展開するシェアハウス運営会社「株式会社ひとまど」のデザインサンプルサイトを制作し、地図によるエリア検索、物件ごとの空室・家賃表示、3ブランドの識別しやすいデザインを実装するとともに、入居までの流れやFAQを整理し、物件比較から見学・入居の問い合わせまでスムーズに進められるサイトを構築しました。",
+    "desc_en": "Using WordPress, we created a sample design website for “Hitomado Co., Ltd.,” a shared housing management company operating in Osaka, Kyoto, Kobe, and Nara. We implemented features such as area search via map, displays of vacancy status and rent for each property, and a design that clearly distinguishes the company’s three brands. We also organized the move-in process and FAQs to build a website that allows users to move seamlessly from comparing properties to scheduling viewings and making inquiries about moving in.",
+    "image": "867600_1000_0.webp",
+    "category": "website wordpress property-search responsive-design ui-ux",
+    "industry": [
+      "realestate"
+    ],
+    "links": {
+      "view": "https://web-prepa.com/share-demo/"
+    }
+  },
+  {
+    "name": "ユイマド｜14の事業を迷わず探せるコーポレートサイトを制作",
+    "desc": "埼玉県川越市で14の事業を展開する企業「株式会社ユイマド」のコーポレートサイトを制作し、多岐にわたる事業を一覧で分かりやすく整理した構成と落ち着いたデザインにより、目的のサービスへスムーズにアクセスできる導線を設計するとともに、レスポンシブ対応・お知らせ機能・SEO内部対策を実装しました。",
+    "desc_en": "We developed the corporate website for “Yuimado Co., Ltd.,” a company operating 14 businesses in Kawagoe City, Saitama Prefecture. Through a structure that clearly organizes its diverse business operations in an at-a-glance format and a sleek design, we designed a user flow that allows visitors to smoothly access their desired services. We also implemented responsive design, a news feed feature, and on-page SEO optimization.",
+    "image": "867603_1000_0.webp",
+    "category": "website corporate responsive-design seo ui-ux",
+    "industry": [
+      "it",
+      "consulting"
+    ],
+    "links": {
+      "view": "https://web-prepa.com/career3/"
+    }
+  },
+  {
+    "name": "TIDEWELL HOTEL｜予約と会員ページを備えた海辺のホテルのサイトを制作",
+    "desc": "福岡・百道浜の海辺のホテル「TIDEWELL HOTEL」のデザインサンプルサイトを制作し、海を望む客室の魅力を写真で訴求するデザインと、客室紹介・館内施設・予約フォーム・会員ページを備えた構成により、宿泊への期待感を高めながら公式サイトからの予約までスムーズに進められる導線を設計しました。",
+    "desc_en": "We created a design sample site for “TIDEWELL HOTEL,” a seaside hotel in Momochihama, Fukuoka. Featuring a design that showcases the appeal of the ocean-view guest rooms through photographs, along with sections highlighting the guest rooms, on-site facilities, a reservation form, and a members-only page, we designed a user flow that builds anticipation for the stay while ensuring a smooth path from the official website to making a reservation.",
+    "image": "867606_1000_0.webp",
+    "category": "website booking responsive-design ui-ux hospitality",
+    "industry": [
+      "hotels"
+    ],
+    "links": {
+      "view": "https://web-prepa.com/hotel2/"
+    }
+  },
+  {
+    "name": "EAVES｜シンプルで心地いい家づくりが伝わる工務店のサイトを制作",
+    "desc": "久留米市の工務店「株式会社EAVES」のデザインサンプルサイトを制作し、ブロンズと黒を基調とした落ち着いたデザイン、全幅の写真スライダー、固定式のサイドメニュー、滑らかなスクロール演出を取り入れ、家づくりの理念や施工事例の魅力を伝えながら、資料請求・見学会予約・お問い合わせへ自然につながる導線を設計しました。",
+    "desc_en": "We created a design showcase website for “EAVES Co., Ltd.,” a construction company based in Kurume City. Featuring a calm design centered on bronze and black tones, a full-width photo slider, a fixed side menu, and smooth scrolling effects, the site conveys the company’s philosophy on homebuilding and the appeal of its project examples, while guiding visitors naturally toward requesting brochures, booking open house tours, and submitting inquiries.",
+    "image": "867609_1000_0.webp",
+    "category": "website responsive-design ui-ux animation design",
+    "industry": [
+      "construction",
+      "realestate"
+    ],
+    "links": {
+      "view": "https://web-prepa.com/demo-eaves/?view=1"
+    }
+  },
+  {
+    "name": "結 -yui-｜作品の世界観が伝わる設計事務所のホームページを制作",
+    "desc": "WordPressを活用し、建築設計事務所「結 -yui-」のデザインサンプルサイトを制作し、余白を活かした洗練されたデザインと大判の建築写真を中心に、作品ごとの背景や設計思想が伝わる構成を実現するとともに、レスポンシブ対応、SEO内部対策、SSL・セキュリティ対策、表示速度の最適化、お問い合わせフォームの設置まで対応しました。",
+    "desc_en": "Using WordPress, we created a sample design website for the architectural design firm “Yui.” Focusing on a sophisticated design that makes effective use of white space and features large-format architectural photographs, we developed a layout that effectively conveys the background and design philosophy behind each project. We also implemented responsive design, on-page SEO, SSL and security measures, page speed optimization, and the installation of a contact form.",
+    "image": "867596_1000_0.webp",
+    "category": "website wordpress responsive-design seo ui-ux",
+    "industry": [
+      "realestate",
+      "construction"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "高齢者・業務支援向けAIチャットボット開発",
+    "desc": "DifyとGPTsを活用し、高齢者・一般ユーザー・企業向けに計42体のAIチャットボットを構築し、構成設計からプロンプト最適化まで一貫して担当しました。",
+    "desc_en": "Using Dify and GPTs, I built a total of 42 AI chatbots for seniors, general users, and businesses, and was responsible for the entire process—from architectural design to prompt optimization.",
+    "image": "654211_1000_0.webp",
+    "category": "ai chatbot prompt-engineering dify gpts",
+    "industry": [
+      "it",
+      "care"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "中小企業向けに決算書PDFを読み取って財務分析するAIエージェントを開発",
+    "desc": "Claude APIとClaude Visionを活用し、決算書PDFの数値抽出、不足情報のヒアリング、必要運転資金の算出、業種別ベンチマーク比較、資金繰り表・経営提言書ドラフトの自動生成までを行うAIエージェントを開発しました。",
+    "desc_en": "Using the Claude API and Claude Vision, we developed an AI agent capable of extracting numerical data from financial statement PDFs, identifying missing information through interviews, calculating required working capital, performing industry-specific benchmark comparisons, and automatically generating drafts of cash flow statements and management proposals.",
+    "image": "835178_1000_0.webp",
+    "category": "ai python document-processing text-generate claude-api",
+    "industry": [
+      "it",
+      "finance",
+      "consulting"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "AI・機械学習を活用した高精度競馬予測システム（JRA対応）を開発",
+    "desc": "機械学習とAIを活用し、馬や騎手の状態、天候などのデータを分析してレース順位を予測する競馬予測システムを開発し、予測精度86％を達成しました。",
+    "desc_en": "Using machine learning and AI, we developed a horse racing prediction system that analyzes data such as the condition of horses and jockeys, as well as weather conditions, to predict race results, achieving an 86% prediction accuracy rate.",
+    "image": "758459_1000_0.webp",
+    "category": "ai machine-learning python data-analysis prediction",
+    "industry": [
+      "games",
+      "sports",
+      "it"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "AIでマンガを自動生成するWebツール「おまかせマンガスタジオ」を開発",
+    "desc": "Gemini APIを活用し、キャラクターの一貫性を保ちながらマンガを自動生成できるブラウザベースのWebツールを開発し、ネーム生成、コマ割り・台詞編集、吹き出し編集、PNG・PDF出力、プロジェクト保存・読込まで実装しました。",
+    "desc_en": "Using the Gemini API, I developed a browser-based web tool capable of automatically generating manga while maintaining character consistency. The tool includes features such as storyboard generation, panel layout and dialogue editing, speech bubble editing, PNG and PDF export, and the ability to save and load projects.",
+    "image": "839028_1000_0.webp",
+    "category": "ai image-generate text-generate webapp gemini-api",
+    "industry": [
+      "it",
+      "games",
+      "publishing"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "AIアイドルライブ配信アプリを開発",
+    "desc": "Flutterを用いてAIアイドルの24時間ライブ配信アプリを開発し、ChatGPT APIによるAI会話、リアルタイムチャット、ギフト・ポイント課金、3Dキャラクター演出、通知、ユーザー管理などの機能を実装し、バックエンドからインフラ構築まで対応しました。",
+    "desc_en": "Using Flutter, I developed a 24-hour live streaming app featuring AI idols. I implemented features such as AI conversation powered by the ChatGPT API, real-time chat, gift and point purchases, 3D character animations, notifications, and user management, handling everything from the backend to infrastructure setup.",
+    "image": "770818_1000_0.webp",
+    "category": "app ai voice-generate payment realtime-chat",
+    "industry": [
+      "entertainment",
+      "games",
+      "it"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "AIを活用したメディテーションアプリの開発",
+    "desc": "OpenAI APIを活用したAIメディテーションアプリの開発に携わり、音声による瞑想コンテンツやリラクゼーション機能の実装から、設計、リリース後の運用サポートまで対応しました。",
+    "desc_en": "I was involved in the development of an AI meditation app using the OpenAI API, handling everything from the implementation of audio meditation content and relaxation features to the design and post-release operational support.",
+    "image": "710518_1000_0.webp",
+    "category": "app ai voice-generate openai-api maintenance",
+    "industry": [
+      "sports",
+      "it"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "営業支援AI SaaSダッシュボードを開発",
+    "desc": "Next.js・React・TypeScript・Supabaseを活用し、中小企業向け営業支援SaaSを開発しました。リード管理、AIによる自動スコアリング・提案文生成、商談パイプラインの可視化、レポート自動出力などの機能を実装しました。",
+    "desc_en": "Using Next.js, React, TypeScript, and Supabase, we developed a sales support SaaS platform for small and medium-sized businesses. We implemented features such as lead management, AI-powered automated scoring and proposal generation, sales pipeline visualization, and automated report generation.",
+    "image": "748783_1000_0.webp",
+    "category": "ai webapp text-generate crm report-generation",
+    "industry": [
+      "it",
+      "staffing",
+      "advertising"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "AI姿勢分析システム｜UX設計・UI・プロトタイプ開発",
+    "desc": "美容・健康分野のAI姿勢分析システムのプロトタイプ開発において、競合調査からUX/UI・情報設計、HTML/CSS/JavaScriptによる実装まで一貫して担当し、利用者が分析結果を理解し、適切に判断できる操作フローを設計しました。",
+    "desc_en": "During the development of a prototype for an AI posture analysis system in the beauty and health sector, I was responsible for the entire process—from competitor research to UX/UI and information architecture, through to implementation using HTML, CSS, and JavaScript—and designed a user flow that enables users to understand the analysis results and make appropriate decisions.",
+    "image": "845889_1000_0.webp",
+    "category": "webapp ai prototype design ui-ux",
+    "industry": [
+      "salon",
+      "sports",
+      "it"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "家具｜Shopify越境ECサイト制作",
+    "desc": "家具を取り扱うShopifyのデモECサイトを制作し、商材やブランドの世界観に合わせた柔軟なデザイン・ストア構築に対応可能です。",
+    "image": "778973_1000_0.webp",
+    "category": "website ec shopify",
+    "industry": [
+      "furniture",
+      "retail"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "扇子｜Shopify越境ECサイト制作",
+    "desc": "扇子を取り扱うShopifyのデモECサイトを制作し、商材やブランドの世界観に合わせた柔軟なデザイン・ストア構築に対応可能です。",
+    "image": "722337_1000_0.webp",
+    "category": "website ec shopify design",
+    "industry": [
+      "retail",
+      "arts"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "ペットショップ｜Shopify越境ECサイト制作",
+    "desc": "ペットショップ向けのShopifyサイトのイメージ画像を制作し、商材やブランドの世界観に合わせたデザイン提案に対応可能です。",
+    "image": "848250_1000_0.webp",
+    "category": "website ec shopify design",
+    "industry": [
+      "pets",
+      "retail"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "コーヒー専門店｜Shopify越境ECサイト制作",
+    "desc": "コーヒー専門店をテーマにしたShopifyのデモECサイトを制作し、商材やブランドの世界観に合わせたデザイン・ストア構築に対応可能です。",
+    "image": "826825_1000_0.webp",
+    "category": "website ec shopify design",
+    "industry": [
+      "food",
+      "retail"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "メンズアパレルブランド｜Shopify越境ECサイト制作",
+    "desc": "メンズアパレルブランド「NOCT」の越境対応Shopify ECサイトを構築し、ディレクションからサイト・バナーデザイン、商品登録まで一貫して担当しました。",
+    "image": "722643_1000_0.webp",
+    "category": "website ec shopify design",
+    "industry": [
+      "fashion",
+      "retail"
+    ],
+    "links": {
+      "view": "https://noct-official.com/"
+    }
+  },
+  {
+    "name": "帯ウォールアート専門店｜Shopify越境ECサイト制作",
+    "desc": "帯を活用したウォールアート専門店のShopify ECサイトを構築し、サイトデザイン、バナーデザイン、多言語翻訳など、サイト制作に関わるすべての工程を一貫して担当しました。",
+    "image": "705374_1000_0.webp",
+    "category": "website ec shopify design",
+    "industry": [
+      "arts",
+      "retail"
+    ],
+    "links": {
+      "view": "https://sakura-art.jp"
+    }
+  },
+  {
+    "name": "桜紅葉｜世界観で“選ばれる”注文住宅・工務店のホームページを制作",
+    "desc": "WordPressを活用し、注文住宅ブランド「桜紅葉」のデザインサンプルサイトを制作し、余白を活かした和モダンなデザインと大判の施工写真で住まいの世界観や温かみを表現するとともに、コンセプト・施工事例・家づくりの流れを通じて共感を促し、資料請求・来場予約につなげる導線設計、レスポンシブ対応、SEO内部対策、セキュリティ対策、表示速度の最適化まで対応しました。",
+    "desc_en": "Using WordPress, we created a design showcase website for the custom home brand “Sakura Momiji.” The site features a modern Japanese design that makes effective use of white space and large-format construction photos to convey the homes’ unique atmosphere and warmth. We also designed the user journey to foster engagement through the brand’s concept, project examples, and the home-building process, driving users to request brochures and schedule site visits. Additionally, we implemented responsive design, on-page SEO, security measures, and page speed optimization.",
+    "image": "867595_1000_0.webp",
+    "category": "website wordpress responsive-design seo ui-ux",
+    "industry": [
+      "realestate",
+      "construction"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "Re:Craft｜施工事例で“選ばれる”リフォーム会社のホームページを制作",
+    "desc": "WordPressを活用し、地域密着型リフォーム会社「Re:Craft」のデザインサンプルサイトを制作し、施工実績や顧客満足度などの数値による信頼性の可視化と写真中心の施工事例ギャラリーを実現するとともに、無料見積もり・現地調査への導線設計、レスポンシブ対応、SEO内部対策、セキュリティ対策、表示速度の最適化まで対応しました。",
+    "desc_en": "Using WordPress, we created a design showcase website for “Re:Craft,” a community-focused remodeling company. We visualized the company’s credibility through metrics such as past projects and customer satisfaction ratings, and built a photo-centric gallery of project examples. Additionally, we designed the site to guide visitors toward free estimates and on-site inspections, and implemented responsive design, on-page SEO, security measures, and page speed optimization.",
+    "image": "867594_1000_0.webp",
+    "category": "website wordpress responsive-design seo ui-ux",
+    "industry": [
+      "realestate",
+      "construction"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "あおぞらクリニック｜予約・アクセスがすぐ分かる、通いたくなるクリニックのサイトを制作",
+    "desc": "WordPressを活用し、内科・小児科などに対応する「あおぞらクリニック」のデザインサンプルサイトを制作し、清潔感のある配色と安心感を与えるコピーで初診の不安を和らげるとともに、診療案内・診療時間・アクセス・電話／Web予約への導線を最適化し、レスポンシブ対応、地域SEO対策、セキュリティ対策、表示速度の最適化、医療広告ガイドラインに配慮したコンテンツ設計まで対応しました。",
+    "desc_en": "Using WordPress, we created a sample design website for “Aozora Clinic,” which provides internal medicine and pediatrics services. We used a clean color scheme and reassuring copy to alleviate anxiety among first-time patients, while also optimizing navigation to clinic information, hours of operation, directions, and phone/online appointment booking. Additionally, we implemented responsive design, local SEO strategies, security measures, page speed optimization, and content design that complies with medical advertising guidelines.",
+    "image": "867593_1000_0.webp",
+    "category": "website wordpress responsive-design seo ui-ux",
+    "industry": [
+      "medical"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "コモレビ歯科｜「削らない・抜かない」が伝わる、通いたくなる歯科医院のサイトを制作",
+    "desc": "WordPressを活用し、歯科医院「コモレビ歯科」のデザインサンプルサイトを制作し、「削らない、抜かない」という治療方針を軸に清潔感と信頼感のあるデザインを実現するとともに、診療案内・院内紹介・アクセス・Web予約への導線を最適化し、レスポンシブ対応、地域SEO対策、セキュリティ対策、表示速度の最適化、医療広告ガイドラインに配慮したコンテンツ設計まで対応しました。",
+    "desc_en": "Using WordPress, we created a sample website for the dental clinic “Komorebi Dental.” Centered on their treatment philosophy of “no drilling, no extractions,” we developed a design that conveys a sense of cleanliness and trust. We also optimized navigation to treatment information, clinic introductions, directions, and online appointments, and implemented responsive design, local SEO strategies, security measures, page speed optimization, and content design that complies with medical advertising guidelines.",
+    "image": "867592_1000_0.webp",
+    "category": "website wordpress responsive-design seo ui-ux",
+    "industry": [
+      "medical"
+    ],
+    "links": {
+      "view": "https://web-prepa.com/hospital2/"
+    }
+  },
+  {
+    "name": "Compass Consulting｜信頼と専門性が伝わるコンサル会社のサイトを制作",
+    "desc": "WordPressを活用し、コンサルティング会社「Compass Consulting」のデザインサンプルサイトを制作し、英字見出しを取り入れた洗練されたデザインと、データ・戦略に基づく専門性や実績を伝えるコンテンツ構成により信頼感を高めるとともに、問い合わせへの導線設計、レスポンシブ対応、SEO内部対策、セキュリティ対策、表示速度の最適化まで対応しました。",
+    "desc_en": "Using WordPress, we created a sample design website for the consulting firm “Compass Consulting.” We enhanced the site’s credibility through a sophisticated design featuring English-language headlines and a content structure that highlights the company’s expertise and track record based on data and strategy. Additionally, we implemented a user journey designed to drive inquiries, ensured responsive design, implemented on-page SEO, strengthened security measures, and optimized page load speed.",
+    "image": "867591_1000_0.webp",
+    "category": "website wordpress responsive-design seo ui-ux",
+    "industry": [
+      "consulting"
+    ],
+    "links": {
+      "view": "https://web-prepa.com/career2/"
+    }
+  },
+  {
+    "name": "Lien｜商品の魅力が引き立つギフトブランドのホームページを制作",
+    "desc": "WordPressを活用し、ギフトブランド「Lien」のデザインサンプルサイトを制作し、上品なブランドコピーと商品写真を引き立てるレイアウトでブランドの世界観を表現するとともに、商品ラインナップ・ブランドストーリー・利用ガイドを整理し、購入・問い合わせにつながる導線設計、レスポンシブ対応、SEO内部対策、セキュリティ対策、表示速度の最適化まで対応しました。",
+    "desc_en": "Using WordPress, we created a design showcase site for the gift brand “Lien.” We expressed the brand’s unique aesthetic through a layout that highlights its elegant brand copy and product photos. We also organized the product lineup, brand story, and user guide, and implemented a user flow designed to drive purchases and inquiries. Additionally, we ensured the site was responsive, implemented on-page SEO, security measures, and optimized page load speed.",
+    "image": "867590_1000_0.webp",
+    "category": "website wordpress responsive-design design ecommerce",
+    "industry": [
+      "retail"
+    ],
+    "links": {
+      "view": "https://web-prepa.com/gift1/"
+    }
+  },
+  {
+    "name": "Career Bridge｜無料相談につながるキャリアコンサルのコーポレートサイトを制作",
+    "desc": "WordPressを活用し、キャリアコンサルティング会社「Career Bridge」のデザインサンプルサイトを制作し、寄り添う姿勢を伝えるコピーと相談実績・満足度・資格などを通じて信頼性と専門性を可視化するとともに、個人向け相談・企業研修のサービス紹介から無料相談予約・お問い合わせへの導線設計、レスポンシブ対応、SEO内部対策、セキュリティ対策、表示速度の最適化まで対応しました。",
+    "desc_en": "Using WordPress, we created a sample website for the career consulting firm “Career Bridge.” We crafted copy that conveys the company’s supportive approach and highlighted its credibility and expertise through its track record of consultations, client satisfaction rates, and professional certifications. Additionally, we handled everything from introducing services—including individual consultations and corporate training—to designing conversion paths leading to free consultation bookings and inquiries, as well as implementing responsive design, on-page SEO, security measures, and page speed optimization.",
+    "image": "867589_1000_0.webp",
+    "category": "website wordpress responsive-design seo ui-ux",
+    "industry": [
+      "consulting",
+      "staffing"
+    ],
+    "links": {
+      "view": "https://web-prepa.com/career1/"
+    }
+  },
+  {
+    "name": "CROSS CRAFT GARAGE｜専門性が伝わる自動車カスタム・整備工場のサイトを制作",
+    "desc": "WordPressを活用し、自動車カスタム・整備工場「CROSS CRAFT GARAGE」のデザインサンプルサイトを制作し、黒を基調としたクールなデザインと力強いコピーで技術力・専門性を訴求するとともに、施工事例やサービス・料金メニューを分かりやすく整理し、問い合わせ・見積依頼への導線設計、レスポンシブ対応、SEO内部対策、セキュリティ対策、表示速度の最適化まで対応しました。",
+    "desc_en": "Using WordPress, we created a sample design website for “CROSS CRAFT GARAGE,” a custom auto and maintenance shop. With a cool, black-themed design and powerful copy, we highlighted the company’s technical expertise and professionalism. We also organized project examples, services, and pricing menus in an easy-to-understand manner, designed a user flow to encourage inquiries and quote requests, and implemented responsive design, on-page SEO, security measures, and page speed optimization.",
+    "image": "867586_1000_0.webp",
+    "category": "website wordpress responsive-design seo ui-ux",
+    "industry": [
+      "automotive"
+    ],
+    "links": {
+      "view": "https://web-prepa.com/car1/"
+    }
+  },
+  {
+    "name": "Shopifyを利用したMilleFee_ECサイト構築",
+    "desc": "Shopifyを活用し、MilleFeeのECサイトを構築しました。",
+    "image": "792138_1000_0.webp",
+    "category": "website ec shopify",
+    "industry": [
+      "retail",
+      "salon"
+    ],
+    "links": {
+      "view": "https://www.millefee.jp/"
+    }
+  },
+  {
+    "name": "ヴィンテージブランドバッグ｜Shopify越境ECサイト制作",
+    "desc": "ヴィンテージブランドバッグを取り扱うShopifyサイトのイメージ画像を制作し、商材やブランドの世界観に合わせたデザイン提案に対応可能です。",
+    "image": "722342_1000_0.webp",
+    "category": "website ec shopify design",
+    "industry": [
+      "fashion",
+      "retail"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "shopifyを利用したショッピングサイト開発",
+    "desc": "UI/UX改善とフロントエンド実装を担当し、トップページのファーストビュー設計、商品導線の最適化、ブランドコンテンツの表示設計、レスポンシブ対応を行いました。",
+    "image": "846718_1000_0.webp",
+    "category": "website ec shopify design",
+    "industry": [
+      "retail"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "ShopifyデザインをFigmaで制作",
+    "desc": "Shopify構築者養成講座において、受講者向けのデザインカンプ制作を担当しています。",
+    "image": "440797_1000_0.webp",
+    "category": "website ec shopify",
+    "industry": [
+      "retail"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "Android・iPhoneアプリ開発実績",
+    "desc": "Android・iOS向けに、スポーツ解析、業務管理、ログイン認証、AI画像処理、3Dビジュアライゼーションなど多様なモバイルアプリを開発し、使いやすいUIと拡張性を重視した企画・設計・実装・改善まで一貫して対応しています。",
+    "desc_en": "We develop a wide range of mobile apps for Android and iOS—including sports analytics, business management, login authentication, AI image processing, and 3D visualization—and provide end-to-end support from planning and design through implementation and improvement, with a focus on user-friendly UIs and scalability.",
+    "image": "861065_1000_0.webp",
+    "category": "app android ai 3d-visualization ui-ux",
+    "industry": [
+      "it",
+      "sports",
+      "games"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "Flutterアプリ開発｜ランニング・ウォーキング・サイクリングを記録する運動管理アプリを制作",
+    "desc": "Flutterを活用し、GPSによる運動記録、ルートの地図表示、アクティビティ履歴、運動データのグラフ分析、フォロー・コメント・いいねなどのコミュニティ機能を備えたランニング・ウォーキング・サイクリング向けモバイルアプリを開発しました。",
+    "desc_en": "Using Flutter, we developed a mobile app for running, walking, and cycling that features GPS-based exercise tracking, route mapping, activity history, graphical analysis of exercise data, and community features such as following, commenting, and liking.",
+    "image": "842888_1000_0.webp",
+    "category": "app google-map fitness social ai",
+    "industry": [
+      "sports",
+      "it"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "柏原市の地域情報を身近に楽しめるスマートフォンアプリ「KashiMo」を開発",
+    "desc": "地域のお店・イベント・クーポン情報や公式YouTubeなどの地域コンテンツを集約し、地域の魅力発信と店舗・事業者の情報発信を支援する、柏原市に密着した地域情報アプリです。",
+    "desc_en": "This is a local information app deeply rooted in Kashiwara City that aggregates local content—such as information on local shops, events, and coupons, as well as the city’s official YouTube channel—to promote the area’s appeal and support local businesses and merchants in sharing their information.",
+    "image": "828784_1000_0.webp",
+    "category": "app map coupon event video",
+    "industry": [
+      "it",
+      "advertising",
+      "travel"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "Flutter旅行アプリ開発｜観光地・ホテルを探せるモバイルアプリUIを構築",
+    "desc": "Flutterを活用し、観光地や宿泊施設の検索・比較、お気に入り、メッセージ、通知などの機能を備え、ライト・ダークテーマに対応した旅行・観光向けモバイルアプリのUIを構築しました。",
+    "desc_en": "Using Flutter, we built the UI for a travel and tourism mobile app that features search and comparison of tourist attractions and accommodations, favorites, messaging, notifications, and other functions, and supports both light and dark themes.",
+    "image": "836421_1000_0.webp",
+    "category": "app travel hotel design ui-ux",
+    "industry": [
+      "travel",
+      "hotels"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "【Androidアプリ制作｜思い出の写真を表示できるメトロノームアプリ】を制作",
+    "desc": "KotlinとAndroid Studioを使用し、BPM・拍数・音声切替・再生／停止操作に対応した、思い出の写真を表示できるAndroid向けメトロノームアプリを開発しました。",
+    "desc_en": "Using Kotlin and Android Studio, I developed an Android metronome app that allows users to display photos of special memories and supports BPM, tempo, audio switching, and play/pause controls.",
+    "image": "828203_1000_0.webp",
+    "category": "app android music audio ui-ux",
+    "industry": [
+      "arts"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "SkinSense AIというアプリを開発",
+    "desc": "AIによる顔写真の解析で乾燥・皮脂・毛穴・くすみ・ニキビ傾向などの肌状態を可視化し、日々の変化の記録と、一人ひとりに合わせたスキンケアルーティンの提案を行う美容アプリです。",
+    "desc_en": "This beauty app uses AI to analyze facial photos and visualize skin conditions such as dryness, excess oil, enlarged pores, dullness, and acne-prone skin. It tracks daily changes and recommends personalized skincare routines for each user.",
+    "image": "824724_1000_0.webp",
+    "category": "ai image-processing data-analysis personalization healthcare",
+    "industry": [
+      "salon",
+      "medical",
+      "it"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "ThumbFlareのAIサムネイル生成アプリ開発",
+    "desc": "React Native（Expo）とTypeScriptを活用し、AI画像生成・API連携によってサムネイルを自動生成するアプリ「ThumbFlare」を開発し、企画・設計からUI/UX、実装、検証、App Store公開準備まで一貫して担当しています。",
+    "desc_en": "Using React Native (Expo) and TypeScript, I developed “ThumbFlare,” an app that automatically generates thumbnails using AI image generation and API integration. I was responsible for the entire process, from planning and design to UI/UX, implementation, testing, and preparation for release on the App Store.",
+    "image": "822520_1000_0.webp",
+    "category": "app ai image-generate ui-ux api",
+    "industry": [
+      "it",
+      "advertising",
+      "mass-media"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "FlutterFlowで男女・グループマッチングアプリを開発",
+    "desc": "FlutterFlow・Firebase・Ruby on Railsを活用し、個人・グループ間のマッチング、チャット、通知、グループ管理、管理画面を備えたモバイルアプリの開発を担当し、バックエンドAPIの設計・開発から継続的な機能改善まで対応しています。",
+    "desc_en": "Using FlutterFlow, Firebase, and Ruby on Rails, I am responsible for developing a mobile app that features individual and group matching, chat, notifications, group management, and an admin dashboard. My role encompasses everything from the design and development of backend APIs to ongoing feature improvements.",
+    "image": "798665_1000_0.webp",
+    "category": "app matching chat firebase api",
+    "industry": [
+      "dating",
+      "it"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "オークション付きライブ配信アプリ",
+    "desc": "漠然とした要件から企画提案・仕様設計・デザイン・開発・テスト・納品まで一貫して担当し、売上向上につながる施策提案と迅速かつ高品質な開発を通じて、会員数4万人を突破したEC型ライブ配信サービスの成長に貢献しました。",
+    "desc_en": "Starting with vague requirements, I was responsible for the entire process—from planning proposals and specification design to design, development, testing, and delivery. By proposing initiatives that drove sales growth and delivering rapid, high-quality development, I contributed to the growth of an e-commerce-based live streaming service that surpassed 40,000 members.",
+    "image": "30866674_1000_0.webp",
+    "category": "webapp ec requirement-definition ui-ux business-strategy system",
+    "industry": [
+      "it",
+      "advertising",
+      "retail"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "ゲームアプリの統計を提供するiOS、Androidアプリ",
+    "desc": "ゲームアプリの統計情報を提供するiOS・Android向けアプリを開発し、SNS共有用の画像付きリンク生成、画像ダウンロード、タブレット対応、多言語対応を実装しました。",
+    "desc_en": "We developed an iOS and Android app that provides statistics on gaming apps, and implemented features such as generating image-based links for sharing on social media, image downloads, tablet support, and multilingual support.",
+    "image": "26747122_1000_0.webp",
+    "category": "app ios android data-analysis",
+    "industry": [
+      "games",
+      "it"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "決済・チャット・顧客管理・営業アプリ「くるん」(androidアプリ、iosアプリ)",
+    "desc": "特定業界向けに、顧客管理・営業チャット・店舗決済を一元化したアプリのサービス設計から機能選定、UI/UX改善、アプリ開発、Web管理画面の構築まで担当し、電話番号認証、チャット、プッシュ通知、クレジットカード決済、顧客・勤怠・スタッフ管理、サブスクリプション課金などの機能を実装しました。",
+    "desc_en": "For a specific industry, I was responsible for everything from service design and feature selection to UI/UX improvements, app development, and the construction of a web-based admin dashboard for an app that centralizes customer management, sales chat, and in-store payments. I implemented features such as phone number verification, chat, push notifications, credit card payments, customer, time and attendance, and staff management, as well as subscription billing.",
+    "image": "32566693_1000_0.webp",
+    "category": "app chat payment crm admin-dashboard",
+    "industry": [
+      "it",
+      "finance"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "（React Native）シンプルなマッチングアプリを開発",
+    "desc": "React Nativeを用いて、プロフィール作成・スワイプ式マッチング・チャット・プッシュ通知機能を備えた、iOS／Android対応のクロスプラットフォーム型マッチングアプリを開発しました。",
+    "desc_en": "Using React Native, we developed a cross-platform dating app compatible with iOS and Android that features profile creation, swipe-based matching, chat, and push notifications.",
+    "image": "680344_1000_0.webp",
+    "category": "app matching profile chat push-notification",
+    "industry": [
+      "dating",
+      "it"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "React Native（TypeScript）で筋トレ記録iOSアプリを開発",
+    "desc": "React Native（TypeScript）とExpoを活用し、パーソナルジム向けにトレーニング種目・重量・回数・セット数の記録、日別・種目別の履歴確認、前回記録の自動表示機能を備えたモバイルアプリを開発し、直感的なUIによる記録継続率と会員満足度の向上に貢献しました。",
+    "desc_en": "Using React Native (TypeScript) and Expo, we developed a mobile app for a personal training gym that allows users to log exercise types, weights, repetitions, and sets; view their history by day or exercise; and automatically display their previous records. The app’s intuitive UI helped improve the rate of consistent log-keeping and member satisfaction.",
+    "image": "742584_1000_0.webp",
+    "category": "app fitness data-analysis ui-ux cross-platform",
+    "industry": [
+      "sports",
+      "it"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "サブスク機能付きLINEbotを開発",
+    "desc": "ユーザーが不足している栄養素を入力すると、実際のコンビニエンスストアで購入可能な商品を提案するシステムです",
+    "desc_en": "This system suggests products available at actual convenience stores when users enter the nutrients they are lacking.",
+    "image": "line.webp",
+    "category": "ai text-generate bot gas openai dify",
+    "industry": [
+      "it",
+      "food",
+      "medical"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "広告デザインのアドバイスをするSlack botを開発",
+    "desc": "広告デザインの画像をメンション付きで投稿すると、その画像を自動で認識し、構成やデザインの改善案をアドバイスする機能を持っています。特に、OpenAIのAPIをバックボーンとして使用し、自然言語処理と画像解析を組み合わせて高精度なアドバイスを提供しています。以下の技術スタックを活用しています。",
+    "desc_en": "When you post an image of an ad design with a mention, the feature automatically recognizes the image and provides suggestions for improving its composition and design. In particular, it uses OpenAI’s API as its backbone and combines natural language processing with image analysis to deliver highly accurate advice.",
+    "image": "537714_1000_0.webp",
+    "category": "ai text-generate bot slack openai gas",
+    "industry": [
+      "it",
+      "advertising"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "マッチングアプリ",
+    "name_en": "Matching App",
+    "desc": "・日本人の女性と韓国人の女性をマッチングする \n ・プロフィール登録、本人確認、多言語、翻訳機能\n ・MAP上で検索 、チャット、いいね、\n ・チケット購入",
+    "desc_en": "・Matches Japanese and Korean women \n ・Profile registration, identity verification, multilingual support, translation\n ・Map-based search, chat, likes\n ・Ticket purchases",
+    "image": "マッチングアプリ.webp",
+    "category": "app android matching chat google-map",
+    "industry": [
+      "dating"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "在庫管理システム - ZAIKO",
+    "desc": "Ruby on Railsで開発した在庫管理システム。仕入・在庫・販売の一元管理が可能。仕入・支払伝票作成、在庫更新、税計算、ユーザー権限管理を搭載。直感的なUIで業務効率を向上。開発費150万円。",
+    "image": "ZAIKO.webp",
+    "category": "webapp system",
+    "industry": [
+      "retail"
+    ],
+    "links": {
+      "view": "https://fujigankyo.chu.jp/system_fujigankyo/sale-management/estimation-new-create"
+    }
+  },
+  {
+    "name": "アフィリエイト分析サイト",
+    "desc": "アフィリエイトマーケター向けの分析サイトを、Vue.jsとPHP Laravelを用いて開発しました。",
+    "image": "アフィリエイト分析サイト.webp",
+    "category": "webapp system data-analysis marketing",
+    "industry": [
+      "advertising",
+      "it"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "自動車・バイク業界向けiPhone・iPadアプリを開発",
+    "desc": "実運用を意識したモバイルアプリを開発し、継続してご依頼いただきました",
+    "desc_en": "We developed a mobile app designed for real-world use, and the client has continued to place orders with us.",
+    "image": "841635_1000_0.webp",
+    "category": "app ios",
+    "industry": [
+      "automotive"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "MakeShopをベーシックモードからクリエイターモードへ移行",
+    "desc": "細かな確認とリスク管理を徹底し、予定より早いサイト公開を実現",
+    "desc_en": "By thoroughly conducting detailed checks and implementing rigorous risk management, we were able to launch the site ahead of schedule.",
+    "image": "841637_1000_0.webp",
+    "category": "website ec makeshop",
+    "industry": [
+      "retail"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "美容サロン向け 予約・顧客管理システムを開発",
+    "desc": "美容室・ネイルサロン・エステサロン向けの予約管理システムを、スマートフォンアプリと管理画面を連携し、オンライン予約、スタッフシフト管理、顧客カルテ管理、LINE通知、キャンセル待ち機能、決済連携など、店舗運営に必要な機能を最適な形で実装",
+    "image": "792463_1000_0.webp",
+    "category": "webapp app reservation qr",
+    "industry": [
+      "it",
+      "salon"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "外資系企業専門の転職エージェントさんの制作",
+    "desc": "キャリアスカウトジャパン株式会社(本社:東京都)は外資系企業の経理・財務、サプライチェーン・物流、人事分野に特化した転職エージェントです。グローバルに活躍したい転職者と企業をサポートしています。",
+    "image": "790017_1000_0.webp",
+    "category": "website hp design",
+    "industry": [
+      "staffing",
+      "consulting"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "リワードアプリ LP／キャンペーンランディングページ制作",
+    "desc": "大分銀行のリワードアプリ（キャンペーン用 LP）を構築しました。クロスデバイス対応のレスポンシブ設計、アニメーション演出・スクロール連動制御、フォームバリデーション機能、SEO 最適化、画像・リソース最適化を実装。銀行という信頼性が問われる業界において、安心感と訴求力を両立した UI／UX 設計を目指しました。",
+    "image": "790016_1000_0.webp",
+    "category": "website lp design seo animation",
+    "industry": [
+      "finance",
+      "it"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "Flutterを活用したヘルスケア・健康管理アプリを開発",
+    "desc": "Flutterを活用し、健康データの記録・分析、通知、クラウド連携、管理画面、予約・申請対応まで一貫して対応可能なiOS・Android両対応のヘルスケアアプリを企画・設計・開発します。",
+    "image": "792462_1000_0.webp",
+    "category": "app ios android design",
+    "industry": [
+      "it",
+      "medical"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "ビューティーサロンLP制作",
+    "desc": "ターゲットの悩みに寄り添い、痩身マシンの専門性と安心感を伝えながら、共感を生むコピーと導線設計で予約につなげるエステサロン向けLPを制作しました。",
+    "image": "790020_1000_0.webp",
+    "category": "website lp design",
+    "industry": [
+      "advertising",
+      "salon"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "美容ブランド Misshelly の Shopify サイト制作",
+    "desc": "Shopifyを活用し、ブランドの世界観を表現したデザインと商品管理、キャンペーン告知、カート機能、法的表記などを備えたヘアケアブランドの公式サイト兼ECサイトを構築しました。",
+    "image": "798508_1000_0.webp",
+    "category": "website ec shopify",
+    "industry": [
+      "retail",
+      "salon"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "ヘアケアのShopifyストアを、悩み診断つきで作りました",
+    "desc": "Shopifyを活用したヘッドスパブランドの公式ECサイトを約1.5か月で構築し、Liquidによるテーマカスタマイズ、メタフィールドを活用した商品管理、JavaScriptによる商品診断機能、決済・Instagram連携、レスポンシブ対応まで一貫して担当しました。",
+    "image": "868169_1000_0.webp",
+    "category": "website ec shopify",
+    "industry": [
+      "fashion",
+      "salon"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "越境ECウェブサイト (Shopify)",
+    "desc": "アメリカ市場向けにゲームやおもちゃなどを販売するサイト",
+    "image": "25418438_1000_0.webp",
+    "category": "website ec shopify",
+    "industry": [
+      "games",
+      "retail"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "自動販売機のアプリの開発",
+    "desc": "Uber Eatsや出前館（Demaecan）と連携し、顧客がこれらのプラットフォームを通じて自動販売機での商品を注文する機能を開発しました。このプロジェクトにより、より多くの顧客にフレッシュな食品を提供し、利便性を高めることを目指しました。",
+    "image": "自動販売機.webp",
+    "category": "app system api",
+    "industry": [
+      "food",
+      "retail"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "投げ銭サイト",
+    "desc": "「TipTap」は、PythonとDjangoを用いて開発された投げ銭サイトになります。",
+    "image": "投げ銭サイト.webp",
+    "category": "webapp python payment",
+    "industry": [
+      "it",
+      "entertainment"
+    ],
+    "links": {
+      "view": "https://tiptap.tokyo/"
+    }
+  },
+  {
+    "name": "AIの占い師アプリ",
+    "desc": "アプリをダウンロードしてカメラロールにある写真を分析を行います。分析結果をchatgptへ投げてユーザーの性格、特徴、将来のことを占っています。",
+    "image": "AIの占い師アプリ.webp",
+    "category": "app ai python chatgpt",
+    "industry": [
+      "dating"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "えのすぱLOVERS公式サイトを制作しました",
+    "desc": "えのすぱLOVERS -巡って、食べて、癒されて。私たちのスキを集めに行こう。",
+    "image": "LOVERS.webp",
+    "category": "website wordpress",
+    "industry": [
+      "travel"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "シンデレラスリープ",
+    "desc": "シンデレラスリープ | Contents",
+    "image": "シンデレラスリープ.webp",
+    "category": "website wordpress",
+    "industry": [
+      "retail"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "EC-CUBEの受注・決済処理を業務フローに合わせてカスタマイズ",
+    "desc": "既存ECの運用を崩さず、決済後の受注・取消フローを業務に合わせて改善",
+    "desc_en": "Improve post-payment order and cancellation workflows to better align with your operations, without disrupting your existing e-commerce setup.",
+    "image": "841657_1000_0.webp",
+    "category": "website ec ec-cube",
+    "industry": [
+      "retail"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "生成AI・AIエージェントを活用した業務自動化システムを開発",
+    "desc": "Web情報の収集・整理・可視化を自動化し、専用ダッシュボードまで構築",
+    "desc_en": "Automate the collection, organization, and visualization of web-based information, and build a dedicated dashboard.",
+    "image": "841597_1000_0.webp",
+    "category": "ai automation data-analysis",
+    "industry": [
+      "it"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "フェイスリフトサロンCLARITY様",
+    "desc": "フェイスリフトサロンCLARITY様 ホームページ制作",
+    "image": "フェイスリフトサロン.webp",
+    "category": "website design wordpress",
+    "industry": [
+      "salon"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "OTA・公式サイト対応 ホテル宿泊データ自動収集システム開発",
+    "desc": "宿泊人数別料金・空室状況・公開月数を正確に取得する高精度スクレイピングプラットフォーム",
+    "image": "ホテル宿泊.webp",
+    "category": "ai gas chatgpt scraping automation",
+    "industry": [
+      "hotels"
+    ],
+    "links": {
+      "view": "https://www.jalan.net/uw/uwp3200/uww3201init.do?callbackHistFlg=1&stayCount=1&roomCount=1&dateUndecided=1&adultNum=4&rootCd=7701&distCd=01&yadNo=384944&smlCd=010202&roomCrack=400000&stayYear=&stayMonth=&stayDay=&screenId=UWW3101&planCd=03618774&roomTypeCd=0517558&planListNumPlan=3_0_0&groupBookingFlg=&ccnt=planlist_cp_y_500_sale_n_0_pp_n_0"
+    }
+  },
+  {
+    "name": "GSCデータを自動でスプレッドシートに出力",
+    "desc": "GASを使用してGoogle Search Console（GSC）から検索パフォーマンスデータを自動的に検索し、スプレッドシートに出力するGoogle Apps Script（GAS）を構築しました。",
+    "image": "GSCデータを自動.webp",
+    "category": "gas automation seo",
+    "industry": [
+      "advertising",
+      "it"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "Flutterflowマッチングアプリ",
+    "desc": "理想の異性と出会えるマッチングアプリを開発しました。",
+    "image": "Flutterflowマッチングアプリ.webp",
+    "category": "app android matching no-code",
+    "industry": [
+      "dating"
+    ],
+    "links": {
+      "view": ""
+    }
+  },
+  {
+    "name": "まつりNOW",
+    "desc": "お祭りで山車が今どこにいるかリアルタイムで分かるWebサービス！",
+    "image": "まつりNOW.webp",
+    "category": "app android map event",
+    "industry": [
+      "travel"
+    ],
+    "links": {
+      "view": "https://apocc.co.jp/matsurinow_lp"
+    }
+  },
+  {
+    "name": "外国人インフルエンサーマッチングサービス『UZU』",
+    "desc": "外国人インフルエンサーと店舗のマッチングサービス「UZU」の開発を担当。",
+    "image": "uzu_.webp",
+    "category": "app android matching",
+    "industry": [
+      "advertising",
+      "restaurants"
+    ],
+    "links": {
+      "view": "https://apocc.co.jp/uzu_lp"
+    }
+  },
+  {
+    "name": "電子書籍 epub3 作成",
+    "desc": "電子書籍 epub3 作成・発表プラットフォームです。",
+    "image": "cocuu.webp",
+    "category": "webapp",
+    "industry": [
+      "publishing"
+    ],
+    "links": {
+      "view": "http://cocuu.net/"
+    }
+  }
+]
